@@ -75,11 +75,11 @@ I am interested in building AI systems that are accurate, explainable, and usefu
 ## Latest Public Projects
 
 <!--START_PROJECTS-->
+- **[E-Commerce-mobile-app](https://github.com/raw-djb/E-Commerce-mobile-app)** — _JavaScript_
 - **[raw-djb](https://github.com/raw-djb/raw-djb)** — _Python_
 - **[Precision-Agriculture-Monitoring-using-ML-Model](https://github.com/raw-djb/Precision-Agriculture-Monitoring-using-ML-Model)** — _Python_
 - **[TD-TP4-Full-Stack-E-Commerce](https://github.com/raw-djb/TD-TP4-Full-Stack-E-Commerce)** — _JavaScript_
 - **[TP-3-E-com-Backend](https://github.com/raw-djb/TP-3-E-com-Backend)** — _JavaScript_
-- **[TP-ML-DJEBIR-Raounak](https://github.com/raw-djb/TP-ML-DJEBIR-Raounak)** — _Jupyter Notebook_
 <!--END_PROJECTS-->
 
 ---
